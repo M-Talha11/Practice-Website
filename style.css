@@ -6,9 +6,88 @@
 html,body{
     height: 100%;
     width: 100%;
+    font-family: sans-serif;
 }
 #main{
     height: 100%;
     width: 100%;
-    background-color: wheat;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 10%;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-family: sans-serif;
+}
+.logo i{
+    color: #F1613C;
+    font-size: 20px;
+}
+.logo-text{
+    color: #242E52;
+    font-size: 25px;
+    font-weight: 500;
+}
+.links a{
+    text-decoration: none;
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-right: 20px;
+    color: #242E52;
+}
+.navbtn button{
+    background-color: #F1613C;
+    color: white;
+    padding: 10px 20px;
+    border-radius:50px;
+    border: none;
+    font-weight: 400;
+    cursor: pointer;
+}
+.section1{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;
+}
+.section-right{
+    max-width: 500px;
+}
+.section-right h1{
+    font-size: 60px;
+    font-family: sans-serif;
+    line-height: 1.1;
+}
+.section-right p{
+    font-size: 16px;
+    font-weight: 200;
+    color: grey;
+    margin: 25px 0;
+    width: 70%;
+    line-height: 1.5;
+} 
+.section-right button{
+    background-color: #F1613C;
+    color: white;
+    padding: 10px 20px;
+    border-radius:50px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 2px 4px 10px black;
+}
+.left-section{
+    width: 400px;
+    height: 400px;
+    background: url(./download-removebg-preview\ \(1\).png);
+    background-size: cover;
+    background-position: center;
 }
